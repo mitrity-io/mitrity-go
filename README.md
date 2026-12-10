@@ -27,7 +27,7 @@ Go ≥ 1.24. No dependency beyond the standard library. Releases are tagged
 
 ## Prerequisite: a co-located edge
 
-The adapter talks to a `mitrity-gateway` (or `mitrity-mcp-sidecar`) running
+The adapter talks to a `mitrity-edge` (or `mitrity-mcp-sidecar`) running
 next to the agent with an `admission` block:
 
 ```yaml
